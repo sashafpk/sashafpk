@@ -59,11 +59,11 @@ I'm passionate about exploring the world of technology, especially Front-End Dev
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&icon_color=A8B58A&ring_color=B46A72" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&langs_count=6" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sashafpk&layout=compact&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&langs_count=6" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFF7E6&ring=B46A72&fire=B46A72&currStreakLabel=B46A72&sideLabels=2D3A47&currStreakNum=2D3A47&sideNums=2D3A47&dates=A8B58A" />
+<img width="70%" src="https://streak-stats.demolab.com?user=sashafpk&hide_border=true&background=FFF7E6&ring=B46A72&fire=B46A72&currStreakLabel=B46A72&sideLabels=2D3A47&currStreakNum=2D3A47&sideNums=2D3A47&dates=A8B58A" />
 
 </div>
 
