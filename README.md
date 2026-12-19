@@ -57,7 +57,7 @@ I'm passionate about exploring the world of technology, especially Front-End Dev
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&icon_color=A8B58A&ring_color=B46A72" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sashafpk&show_icons=true&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&icon_color=A8B58A&ring_color=B46A72" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sashafpk&layout=compact&hide_border=true&bg_color=FFF7E6&title_color=B46A72&text_color=2D3A47&langs_count=6" />
 
